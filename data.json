@@ -1,0 +1,42 @@
+{
+    "subject_1": {
+        "name": "📘 مادة 1",
+        "lectures": {
+            "sub1_lecture1": {
+                "name": "📄 محاضرة 1",
+                "file": "pdfs/mat1_lec1.pdf"
+            },
+            "sub1_lecture2": {
+                "name": "📄 محاضرة 2",
+                "file": "pdfs/mat1_lec2.pdf"
+            }
+        }
+    },
+    "subject_2": {
+        "name": "📗 مادة 2",
+        "lectures": {
+            "sub2_lecture1": {
+                "name": "📄 محاضرة 1",
+                "file": "pdfs/mat2_lec1.pdf"
+            },
+            "sub2_lecture2": {
+                "name": "📄 محاضرة 2",
+                "file": "pdfs/mat2_lec2.pdf"
+            }
+        }
+    },
+    "subject_3": {
+        "name": "📗 مادة 2",
+        "lectures": {
+            "sub2_lecture1": {
+                "name": "📄 محاضرة 1",
+                "file": "pdfs/mat2_lec1.pdf"
+            },
+            "sub2_lecture2": {
+                "name": "📄 محاضرة 2",
+                "file": "pdfs/mat2_lec2.pdf"
+            }
+        }
+    }
+
+}
